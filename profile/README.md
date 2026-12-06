@@ -1,0 +1,26 @@
+# ScrapingRabbit
+
+Open-source SDKs, agent tools and examples for the [ScrapingRabbit](https://scrapingrabbit.com) web data API: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google, App Store and SEO data as JSON, with one API key. API reference: [scrapingrabbit.com/docs](https://scrapingrabbit.com/docs). OpenAPI spec: [scrapingrabbit.com/openapi.json](https://scrapingrabbit.com/openapi.json).
+
+You pay credits only when a call returns data; failed calls are free. New accounts get 100 free credits, no card needed: [scrapingrabbit.com/login](https://scrapingrabbit.com/login).
+
+## Packages and integrations
+
+| Use it from | Repo | Install |
+|---|---|---|
+| Python | [scrapingrabbit-python](https://github.com/scrapingrabbit/scrapingrabbit-python) | `pip install scrapingrabbit` |
+| JavaScript / TypeScript | [scrapingrabbit-node](https://github.com/scrapingrabbit/scrapingrabbit-node) | `npm install scrapingrabbit` |
+| Any language (curl, Node and Python examples for every endpoint) | [scrapingrabbit-examples](https://github.com/scrapingrabbit/scrapingrabbit-examples) | none, HTTP |
+| MCP clients (Claude, Cursor, VS Code) and the `scrapingrabbit` CLI | [scrapingrabbit-mcp](https://github.com/scrapingrabbit/scrapingrabbit-mcp) | `npx -y scrapingrabbit-mcp` |
+| Agent skill (Claude Code, Codex, Cursor) | [scrapingrabbit-skills](https://github.com/scrapingrabbit/scrapingrabbit-skills) | `npx skills add scrapingrabbit/scrapingrabbit-skills` |
+| LangChain | [langchain-scrapingrabbit](https://github.com/scrapingrabbit/langchain-scrapingrabbit) | `pip install langchain-scrapingrabbit` |
+| LlamaIndex | [llama-index-tools-scrapingrabbit](https://github.com/scrapingrabbit/llama-index-tools-scrapingrabbit) | `pip install llama-index-tools-scrapingrabbit` |
+| CrewAI | [crewai-scrapingrabbit](https://github.com/scrapingrabbit/crewai-scrapingrabbit) | `pip install crewai-scrapingrabbit` |
+| LangChain.js | [scrapingrabbit-integrations](https://github.com/scrapingrabbit/scrapingrabbit-integrations/tree/main/packages/langchain-scrapingrabbit-js) | `npm install langchain-scrapingrabbit @langchain/core` |
+| n8n (community node) | [scrapingrabbit-integrations](https://github.com/scrapingrabbit/scrapingrabbit-integrations/tree/main/packages/n8n-nodes-scrapingrabbit) | Settings > Community nodes > `n8n-nodes-scrapingrabbit` |
+
+The SDKs and agent integrations are generated from the OpenAPI spec, so each one offers every endpoint the API has.
+
+## About
+
+These repositories are maintained by the ScrapingRabbit team and are MIT licensed. Issues and pull requests are welcome on any of them.
