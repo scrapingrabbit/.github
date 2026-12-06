@@ -18,6 +18,11 @@ You pay credits only when a call returns data; failed calls are free. New accoun
 | CrewAI | [crewai-scrapingrabbit](https://github.com/scrapingrabbit/crewai-scrapingrabbit) | `pip install crewai-scrapingrabbit` |
 | LangChain.js | [scrapingrabbit-integrations](https://github.com/scrapingrabbit/scrapingrabbit-integrations/tree/main/packages/langchain-scrapingrabbit-js) | `npm install langchain-scrapingrabbit @langchain/core` |
 | n8n (community node) | [scrapingrabbit-integrations](https://github.com/scrapingrabbit/scrapingrabbit-integrations/tree/main/packages/n8n-nodes-scrapingrabbit) | Settings > Community nodes > `n8n-nodes-scrapingrabbit` |
+| Vercel AI SDK and Mastra | [ai-sdk-scrapingrabbit](https://github.com/scrapingrabbit/ai-sdk-scrapingrabbit) | `npm install @scrapingrabbit/ai-sdk ai` |
+| Haystack | [scrapingrabbit-haystack](https://github.com/scrapingrabbit/scrapingrabbit-haystack) | `pip install scrapingrabbit-haystack` |
+| `llm` command-line tool | [llm-scrapingrabbit](https://github.com/scrapingrabbit/llm-scrapingrabbit) | `llm install llm-scrapingrabbit` |
+| Dify | [dify-plugin-scrapingrabbit](https://github.com/scrapingrabbit/dify-plugin-scrapingrabbit) | `.difypkg` from [releases](https://github.com/scrapingrabbit/dify-plugin-scrapingrabbit/releases) |
+| Claude Code plugin | [scrapingrabbit-claude-plugin](https://github.com/scrapingrabbit/scrapingrabbit-claude-plugin) | `/plugin marketplace add scrapingrabbit/scrapingrabbit-claude-plugin` |
 
 The SDKs and agent integrations are generated from the OpenAPI spec, so each one offers every endpoint the API has.
 
