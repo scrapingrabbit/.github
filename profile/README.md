@@ -24,7 +24,7 @@ You pay credits only when a call returns data; failed calls are free. New accoun
 | Dify | [dify-plugin-scrapingrabbit](https://github.com/scrapingrabbit/dify-plugin-scrapingrabbit) | `.difypkg` from [releases](https://github.com/scrapingrabbit/dify-plugin-scrapingrabbit/releases) |
 | Claude Code plugin | [scrapingrabbit-claude-plugin](https://github.com/scrapingrabbit/scrapingrabbit-claude-plugin) | `/plugin marketplace add scrapingrabbit/scrapingrabbit-claude-plugin` |
 
-The SDKs and agent integrations are generated from the OpenAPI spec, so each one offers every endpoint the API has.
+The SDKs, the MCP server and the agent integrations are generated from the OpenAPI spec. The Python and Node SDKs and the MCP server check it every day and release new endpoints; integrations that carry their own copy of the endpoint list (n8n, LangChain.js, Dify) get them with their next release.
 
 ## About
 
