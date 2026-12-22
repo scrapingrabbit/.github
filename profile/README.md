@@ -2,7 +2,7 @@
 
 Open-source SDKs, agent tools and examples for the [ScrapingRabbit](https://scrapingrabbit.com) web data API: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google, App Store and SEO data as JSON, with one API key. API reference: [scrapingrabbit.com/docs](https://scrapingrabbit.com/docs). OpenAPI spec: [scrapingrabbit.com/openapi.json](https://scrapingrabbit.com/openapi.json).
 
-You pay credits only when a call returns data; failed calls are free. New accounts get 1,000 free credits, no card needed: [scrapingrabbit.com/login](https://scrapingrabbit.com/login).
+You pay only for successful calls. Failed calls are free, and so is a 404 (not found). A successful call with an empty result, such as a profile without posts, is charged like any other. New accounts get 1,000 free credits, no card needed: [scrapingrabbit.com/login](https://scrapingrabbit.com/login).
 
 ## Packages and integrations
 
