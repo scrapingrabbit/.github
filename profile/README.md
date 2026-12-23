@@ -17,7 +17,7 @@ You pay only for successful calls. Failed calls are free, and so is a 404 (not f
 | LlamaIndex | [llama-index-tools-scrapingrabbit](https://github.com/scrapingrabbit/llama-index-tools-scrapingrabbit) | `pip install llama-index-tools-scrapingrabbit` |
 | CrewAI | [crewai-scrapingrabbit](https://github.com/scrapingrabbit/crewai-scrapingrabbit) | `pip install crewai-scrapingrabbit` |
 | LangChain.js | [scrapingrabbit-integrations](https://github.com/scrapingrabbit/scrapingrabbit-integrations/tree/main/packages/langchain-scrapingrabbit-js) | `npm install langchain-scrapingrabbit @langchain/core` |
-| n8n (community node) | [scrapingrabbit-integrations](https://github.com/scrapingrabbit/scrapingrabbit-integrations/tree/main/packages/n8n-nodes-scrapingrabbit) | Settings > Community nodes > `n8n-nodes-scrapingrabbit` |
+| n8n (community node) | [n8n-nodes-scrapingrabbit](https://github.com/scrapingrabbit/n8n-nodes-scrapingrabbit) | Settings > Community nodes > `n8n-nodes-scrapingrabbit` |
 | Vercel AI SDK and Mastra | [ai-sdk-scrapingrabbit](https://github.com/scrapingrabbit/ai-sdk-scrapingrabbit) | `npm install @scrapingrabbit/ai-sdk ai` |
 | Haystack | [scrapingrabbit-haystack](https://github.com/scrapingrabbit/scrapingrabbit-haystack) | `pip install scrapingrabbit-haystack` |
 | `llm` command-line tool | [llm-scrapingrabbit](https://github.com/scrapingrabbit/llm-scrapingrabbit) | `llm install llm-scrapingrabbit` |
