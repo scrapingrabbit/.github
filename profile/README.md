@@ -21,7 +21,7 @@ You pay only for successful calls. Failed calls are free, and so is a 404 (not f
 | Vercel AI SDK and Mastra | [ai-sdk-scrapingrabbit](https://github.com/scrapingrabbit/ai-sdk-scrapingrabbit) | `npm install @scrapingrabbit/ai-sdk ai` |
 | Haystack | [scrapingrabbit-haystack](https://github.com/scrapingrabbit/scrapingrabbit-haystack) | `pip install scrapingrabbit-haystack` |
 | `llm` command-line tool | [llm-scrapingrabbit](https://github.com/scrapingrabbit/llm-scrapingrabbit) | `llm install llm-scrapingrabbit` |
-| Dify | [dify-plugin-scrapingrabbit](https://github.com/scrapingrabbit/dify-plugin-scrapingrabbit) | `.difypkg` from [releases](https://github.com/scrapingrabbit/dify-plugin-scrapingrabbit/releases) |
+| Dify | [dify-plugin-scrapingrabbit](https://github.com/scrapingrabbit/dify-plugin-scrapingrabbit) | [Dify Marketplace](https://marketplace.dify.ai/plugin/scrapingrabbit/scrapingrabbit), or `.difypkg` from [releases](https://github.com/scrapingrabbit/dify-plugin-scrapingrabbit/releases) |
 | Claude Code plugin | [scrapingrabbit-claude-plugin](https://github.com/scrapingrabbit/scrapingrabbit-claude-plugin) | `/plugin marketplace add scrapingrabbit/scrapingrabbit-claude-plugin` |
 
 The SDKs, the MCP server and the agent integrations are generated from the OpenAPI spec. The Python and Node SDKs and the MCP server check it every day and release new endpoints; integrations that carry their own copy of the endpoint list (n8n, LangChain.js, Dify) get them with their next release.
